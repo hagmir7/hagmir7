@@ -2,8 +2,9 @@
 **Full-Stack Developer** | Morocco 🇲🇦
 
 ## About Me
-I'm a passionate full-stack developer at [INTERCOCINA](https://www.intercocina.com/), building scalable web applications and delivering innovative solutions. With expertise spanning frontend frameworks to backend architectures, I specialize in creating robust, user-centric applications.
-Currently expanding my expertise in **Big Data** technologies to stay at the forefront of modern development practices.
+I'm a dedicated **Full-Stack Developer** at [INTERCOCINA](https://www.intercocina.com/), specializing in designing, developing, and maintaining scalable, high-performance web applications. With expertise in modern frontend frameworks, backend architectures, and database management, I focus on delivering secure, reliable, and user-centric solutions that address real-world business challenges.
+
+Currently expanding my expertise in **Cloud Computing**, with a particular interest in cloud infrastructure, DevOps, containerization, and automated deployment strategies. I'm committed to continuous learning, technical excellence, and leveraging emerging technologies to build efficient, scalable, and future-ready digital solutions.
 ## What I Do
 - 💼 **Current Role**: Full-Stack Developer at INTERCOCINA
 - 🚀 **Specializations**: React, Python, Django, PHP, Laravel, MySQL
