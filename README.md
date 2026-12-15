@@ -86,13 +86,6 @@ I'm passionate about software engineering, open-source development, continuous l
 - Scalable and High-Availability Applications
 - Platform Engineering and Hosting Infrastructure
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hagmir7&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hagmir7&layout=compact&theme=transparent&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=hagmir7&theme=transparent&hide_border=true)
 
 ## 🤝 Let's Connect
 
