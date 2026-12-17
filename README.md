@@ -4,7 +4,6 @@
 **Full-Stack Developer | Cloud Computing Enthusiast | Morocco 🇲🇦**
 
 ## 👨‍💻 About Me
-
 I'm a dedicated **Full-Stack Developer** at [INTERCOCINA](https://www.intercocina.com/), specializing in designing, developing, and maintaining scalable, secure, and high-performance applications.
 
 With expertise in modern frontend frameworks, backend architectures, database management, and API development, I focus on delivering reliable, maintainable, and user-centric solutions that address real-world business challenges.
