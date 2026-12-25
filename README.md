@@ -1,6 +1,5 @@
 # Hassan Agmir
 **Full-Stack Developer | Cloud Computing Enthusiast | Morocco 🇲🇦**
-
 ## 👨‍💻 About Me
 I'm a dedicated **Full-Stack Developer** at [INTERCOCINA](https://www.intercocina.com/), specializing in designing, developing, and maintaining scalable, secure, and high-performance applications.
 
